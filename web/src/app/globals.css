@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/rubik";
+
+@theme {
+  --color-smash-primary: #6a23a9;
+  --color-smash-primary-hover: #60209a;
+  --color-smash-primary-disabled: #6a23a933;
+  --color-smash-brand-ink: #290e43;
+  --color-smash-ink: #1e1e1e;
+  --color-smash-muted: #6d6999;
+  --color-smash-canvas: #fcfcfd;
+  --color-smash-on-primary: #fcfcfd;
+  --color-smash-hairline: #6d699933;
+  --color-smash-hairline-soft: #6d69991f;
+  --color-smash-accent-light: #b5afff;
+  --color-smash-surface-soft: #b5afff1f;
+  --color-smash-surface-strong: #b5afff3d;
+  --color-smash-error: #e5484d;
+  --color-smash-error-ink: #b92b31;
+  --color-smash-error-bg: #ffe4e4;
+  --color-smash-warning-ink: #845400;
+  --color-smash-warning-bg: #fff0de;
+  --color-smash-info-ink: #005fb8;
+  --color-smash-info-bg: #dbf0ff;
+  --color-smash-success-ink: #1b7548;
+
+  --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Rubik Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-smash-xs: 6px;
+  --radius-smash-sm: 10px;
+  --radius-smash-md: 16px;
+  --radius-smash-lg: 24px;
+
+  --shadow-smash-1: 0 1px 2px 0 #6d699914;
+  --shadow-smash-2: 0 4px 12px 0 #6d699929;
+}
+
+:root {
+  color-scheme: light;
+  min-height: 100%;
+  background: linear-gradient(135deg, var(--color-smash-canvas) 0%, var(--color-smash-canvas) 55%, var(--color-smash-surface-strong) 100%) var(--color-smash-canvas);
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  color: var(--color-smash-ink);
+  font-family: var(--font-sans);
+}
+
+button,
+input {
+  font: inherit;
+}

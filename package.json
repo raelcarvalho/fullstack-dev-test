@@ -1,0 +1,26 @@
+{
+  "name": "smash-gift-message-suggester",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web"
+  ],
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "concurrently --kill-others-on-fail --names backend,web \"npm run dev:backend\" \"npm run dev:web\"",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:web": "npm run dev --workspace web",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "test:e2e": "npm run test:e2e --workspace web",
+    "build": "npm run build --workspaces --if-present",
+    "start": "concurrently --kill-others-on-fail --names backend,web \"npm run start --workspace backend\" \"npm run start --workspace web\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
